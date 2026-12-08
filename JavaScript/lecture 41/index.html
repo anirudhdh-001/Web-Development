@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Hello</h1>
+
+    <form action="" id="form">
+
+        <div>
+            <lable for="username">Name:</lable>
+            <input type="text" id="username" placeholder="Enter your name">
+            <span id="error-msg" style="color: red;"></span>
+        </div>
+
+        <div>
+            <lable for="email">Email:</lable>
+            <input type="email" id="email" placeholder="Enter your email">
+        </div>
+
+        <div>
+            <lable for="password">Password:</lable>
+            <input type="password" id="password" placeholder="Enter your password">
+        </div>
+        <p id="password-hint" class="hidden">must be atleast 8 characters</p>
+
+        <div>
+            <lable for="bio">Bio:</lable>
+            <textarea id="bio" placeholder="Enter your bio ..."></textarea>
+            <p id="char-count"></p>
+        </div>
+
+        <div>
+            <label for="country">Select your country :</label>
+            <select name="country" id="country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select>
+        </div>
+
+        <div>
+            <input type="checkbox" id="cheakbox">
+            <label for="cheakbox">I agree to the terms and conditions.</label>
+        </div>
+
+        <button type="submit" id="btn">Create Account</button>
+    </form>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

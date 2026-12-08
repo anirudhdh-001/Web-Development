@@ -1,0 +1,55 @@
+h1 {
+    color: aquamarine;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#yuyu-regular {
+    font-family: "Yuyu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#sagar {
+    font-size: 100px;
+    /* letter-spacing: -30px; */
+    text-shadow: 10px 10px 10px blue;
+}
+
+p {
+    font-size: 30px;
+    font-weight: 900;
+    text-indent: 30px;
+    /* paragraph first spacing */
+    /* fakaro padavav mate */
+}
+
+#anu {
+    font-style: normal;
+    font-variant: small-caps;
+    line-height: 5;
+    letter-spacing: 3px;
+    word-spacing: 30px;
+}
+
+#vikas {
+    text-align: center;
+}
+
+#nilesh {
+    /* text-align: center;
+     border: 1px solid red;
+     display: block;
+     text-decoration: underline dashed;
+     text-transform: capitalize;
+     text-transform: lowercase; */
+    text-indent: 30px;
+}
+#color{
+    color: red;
+    color: #15155b;
+    color: rgb(255, 0, 0);
+    color: rgba(255, 0, 0, 0.355);
+    color: hsl(0, 100%, 50%);
+    color: hsla(0, 100%, 50%,0.326);
+    background-color: aqua;
+}

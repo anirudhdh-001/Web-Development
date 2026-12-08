@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=div, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Forms</h1>
+    <div>
+        <form action="formsubmit.html">
+            <fieldset>
+                <legend>Enter your information</legend>
+                <label for="Fullname">Full name :</label>
+                <input type="text" id="Fullname" placeholder="Enter your name" required>
+
+                <br><br>
+                <label for="email">Email :</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <br><br>
+                <label for="password">Password :</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <br><br>
+                <label for="cheakbox">Are you 18 + ? :</label>
+                <input type="checkbox" id="cheakbox">
+
+                <br><br>
+                <label for="phonenumber">Enter your phonr number :</label>
+                <input type="number" id="phonenumber" placeholder="Enter your phonenumber" required min="0">
+
+                <br><br>
+                <label for="gender">Gender :</label>
+                <label for="male">Male </label>
+                <input type="radio" id="male" name="gender">
+                <label for="female">Female </label>
+                <input type="radio" id="female" name="gender">
+
+                <br><br>
+                <label for="date">Enter your phonr DOB :</label>
+                <input type="date" id="date" required>
+
+                <br><br>
+                <label for="file">Upload photo :</label>
+                <input type="file" id="file" required>
+
+                <br><br>
+                <label for="city">Select your city :</label>
+                <select name="" id="city">
+                    <option value="Una">Una</option>
+                    <option value="Rajkot">Rajkot</option>
+                    <option value="Junagadh">Junagadh</option>
+                    <option value="Vadodara">Vadodara</option>
+                    <option value="Bhavnagar" selected>Bhavnagar</option>
+                    <option value="Surat">Surat</option>
+                    <option value="Anand">Anand</option>
+                    <option value="Ahamadabad">Ahamadabad</option>
+                </select>
+
+                <br><br>
+                <input type="submit">
+                <p> best use is button not input type submit</p>
+
+                <br><br>
+                <button type="submit">submit form</button>
+            </fieldset>
+        </form>
+    </div>
+</body>
+
+</html>
